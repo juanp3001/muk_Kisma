@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="kisma_demo_page" name="Kismasoft Fusion — Demo">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure">
+                <section class="ks-hero">
+                    <div class="container py-5">
+                        <span class="ks-eyebrow">KISMASOFT · TECNOLOGÍA EMPRESARIAL</span>
+                        <h1 class="display-4 fw-bold mt-3">Tecnología que impulsa tu <span>tranquilidad y productividad.</span></h1>
+                        <p class="lead mt-3">Conecta ventas, facturación electrónica, inventario y todo tu negocio.</p>
+                        <a href="#kisma-store" class="btn ks-btn mt-3">Explorar KismaStore</a>
+                    </div>
+                </section>
+                <section id="kisma-store" class="ks-store py-5">
+                    <div class="container">
+                        <span class="ks-eyebrow">KISMASTORE</span>
+                        <h2 class="fw-bold">Equipa. Conecta. Crece.</h2>
+                        <p>Un catálogo tecnológico con herramientas de comparación y cotización.</p>
+                        <div class="row g-4 mt-2">
+                            <div class="col-md-4">
+                                <div class="ks-product" data-ks-name="Impresora térmica 80 mm" data-ks-price="85">
+                                    <div class="ks-photo"><span class="ks-device ks-printer">▤</span></div>
+                                    <h3>Impresora térmica 80 mm</h3>
+                                    <p>Equipo para comprobantes POS. Imagen ilustrativa.</p>
+                                    <strong>$85.00 <small>referencial</small></strong>
+                                    <label class="d-block my-2"><input class="ks-compare" type="checkbox"/> Comparar</label>
+                                    <button class="btn ks-btn ks-add" type="button">Agregar</button>
+                                    <button class="btn btn-outline-secondary ks-whatsapp" type="button">Consultar por WhatsApp</button>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="ks-product" data-ks-name="Terminal POS táctil" data-ks-price="350">
+                                    <div class="ks-photo"><span class="ks-device ks-terminal">▣</span></div>
+                                    <h3>Terminal POS táctil</h3>
+                                    <p>Terminal para ventas y caja. Imagen ilustrativa.</p>
+                                    <strong>$350.00 <small>referencial</small></strong>
+                                    <label class="d-block my-2"><input class="ks-compare" type="checkbox"/> Comparar</label>
+                                    <button class="btn ks-btn ks-add" type="button">Agregar</button>
+                                    <button class="btn btn-outline-secondary ks-whatsapp" type="button">Consultar por WhatsApp</button>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="ks-product" data-ks-name="Lector de códigos 2D" data-ks-price="65">
+                                    <div class="ks-photo"><span class="ks-device ks-scanner">▥</span></div>
+                                    <h3>Lector de códigos 2D</h3>
+                                    <p>Lectura de códigos y QR. Imagen ilustrativa.</p>
+                                    <strong>$65.00 <small>referencial</small></strong>
+                                    <label class="d-block my-2"><input class="ks-compare" type="checkbox"/> Comparar</label>
+                                    <button class="btn ks-btn ks-add" type="button">Agregar</button>
+                                    <button class="btn btn-outline-secondary ks-whatsapp" type="button">Consultar por WhatsApp</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ks-summary mt-4">
+                            <h3>Mi cotización</h3>
+                            <div id="ks-cart-lines">Agrega productos para preparar tu cotización.</div>
+                            <p class="mt-2"><strong>Total referencial: <span id="ks-cart-total">$0.00</span></strong></p>
+                            <button id="ks-cart-whatsapp" type="button" class="btn ks-btn">Enviar cotización a WhatsApp</button>
+                            <hr/>
+                            <h3>Comparar precios</h3>
+                            <div id="ks-comparison">Selecciona dos o más productos.</div>
+                        </div>
+                        <p class="small mt-3">Demostración sin compras ni pagos reales. Los precios son ficticios y las consultas de WhatsApp utilizan el selector de contacto hasta configurar el número comercial.</p>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+    <record id="kisma_demo_website_page" model="website.page">
+        <field name="name">Kismasoft Fusion Demo</field>
+        <field name="url">/kisma-demo</field>
+        <field name="view_id" ref="kisma_demo_page"/>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>
