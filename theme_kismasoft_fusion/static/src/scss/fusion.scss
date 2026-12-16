@@ -1,0 +1,22 @@
+$ks-navy: #090e23;
+$ks-violet: #7853dc;
+$ks-cyan: #21d7ef;
+.ks-hero { background: radial-gradient(ellipse at 85% 20%, #463276, $ks-navy 75%); color: #fff; padding: 70px 0; min-height: 450px; }
+.ks-hero h1 { max-width: 850px; line-height: 1.13; }
+.ks-hero h1 span { background: linear-gradient(90deg, $ks-cyan, #a58aff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ks-eyebrow { color: $ks-cyan; letter-spacing: .17em; font-size: .75rem; font-weight: 700; }
+.ks-btn { background: linear-gradient(110deg, #2463eb, $ks-violet); border: 0; color: white !important; border-radius: 10px; padding: .7rem 1.1rem; }
+.ks-btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
+.ks-store { background: #f5f7fc; color: #17233e; }
+.ks-product { background: #fff; border-radius: 18px; border: 1px solid #e1e5f0; padding: 18px; height: 100%; transition: transform .25s ease, box-shadow .25s ease; }
+.ks-product:hover { transform: translateY(-5px); box-shadow: 0 16px 32px #171b3518; }
+.ks-product h3 { font-size: 1.2rem; margin-top: 1rem; }
+.ks-product strong { color: $ks-violet; font-size: 1.35rem; }
+.ks-product strong small { color: #68738b; font-size: .7rem; font-weight: 400; }
+.ks-photo { height: 185px; display: grid; place-items: center; border-radius: 14px; background: linear-gradient(130deg,#e3edff,#e8defa); overflow:hidden; }
+.ks-device { font-size: 6rem; color: #5a50ac; text-shadow: 12px 12px 12px #38346942; transform: rotate(-8deg); transition: transform .5s ease; animation: ks-hover 4s ease-in-out infinite; }
+.ks-photo:hover .ks-device { animation-play-state: paused; transform: rotate(0deg) scale(1.15); }
+.ks-product .btn { margin: .25rem .25rem .25rem 0; }
+.ks-summary { background: #fff; border-radius: 18px; padding: 24px; }
+@keyframes ks-hover { 50% { translate: 0 -7px; } }
+@media (prefers-reduced-motion: reduce) { .ks-device { animation: none; } .ks-product, .ks-device { transition:none; } }
